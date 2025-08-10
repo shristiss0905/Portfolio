@@ -137,66 +137,59 @@
 				</div>
 			</article>
 
-		<!-- Contact -->
-			<article id="contact" class="wrapper style4">
-				<div class="container medium">
-					<header>
-						<h2>Let's Work Together!</h2>
-						<p>If you're looking for a detail-oriented Data Analyst who can turn data into actionable insights, feel free to reach out. Whether it's collaboration, freelancing, or full-time opportunities — I'm excited to connect.<</p>
-					</header>
-					<div class="row">
-						<div class="col-12">
-							<form method="post" action="#">
-								<div class="row">
-									<div class="col-6 col-12-small">
-										<input type="text" name="name" id="name" placeholder="Name" />
-									</div>
-									<div class="col-6 col-12-small">
-										<input type="text" name="email" id="email" placeholder="Email" />
-									</div>
-									<div class="col-12">
-										<input type="text" name="subject" id="subject" placeholder="Subject" />
-									</div>
-									<div class="col-12">
-										<textarea name="message" id="message" placeholder="Message"></textarea>
-									</div>
-									<div class="col-12">
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" /></li>
-											<li><input type="reset" value="Clear Form" class="alt" /></li>
-										</ul>
-									</div>
-								</div>
-							</form>
-						</div>
-						<div class="col-12">
-							<hr />
-							<h3>Find me on ...</h3>
-							<ul class="social">
-								<li><a href="www.linkedin.com/in/shristi-sharma-881917260" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-								<li><a href="https://github.com/shristiss0905" class="icon brands fa-github"><span class="label">Github</span></a></li>
-								<!--
-								<li><a href="#" class="icon solid fa-rss"><span>RSS</span></a></li>
-								<li><a href="#" class="icon brands fa-instagram"><span>Instagram</span></a></li>
-								<li><a href="#" class="icon brands fa-foursquare"><span>Foursquare</span></a></li>
-								<li><a href="#" class="icon brands fa-skype"><span>Skype</span></a></li>
-								<li><a href="#" class="icon brands fa-soundcloud"><span>Soundcloud</span></a></li>
-								<li><a href="#" class="icon brands fa-youtube"><span>YouTube</span></a></li>
-								<li><a href="#" class="icon brands fa-blogger"><span>Blogger</span></a></li>
-								<li><a href="#" class="icon brands fa-flickr"><span>Flickr</span></a></li>
-								<li><a href="#" class="icon brands fa-vimeo"><span>Vimeo</span></a></li>
-								-->
-							</ul>
-							<hr />
-						</div>
-					</div>
-					<footer>
-						<ul id="copyright">
-							<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</footer>
-				</div>
-			</article>
+		<!-- Include Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<section id="contact" style="background:#222; color:white; padding:40px; font-family:Arial, sans-serif;">
+  <div style="display:flex; flex-wrap:wrap; gap:50px;">
+
+    <!-- Left Side -->
+    <div style="flex:1; min-width:250px;">
+      <h3 style="color:#ccc; margin-bottom:15px;">
+        <i class="fas fa-address-book" style="margin-right:8px;"></i> Reach Me Out
+      </h3>
+      <p><i class="fas fa-phone" style="margin-right:8px;"></i> <strong>Contact Number:</strong> 9971009124</p>
+      <p><i class="fas fa-envelope" style="margin-right:8px;"></i> <strong>Email ID:</strong> ss.shristi.sharma@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt" style="margin-right:8px;"></i> <strong>Location:</strong> New Delhi</p>
+
+      <h3 style="color:#ccc; margin:25px 0 15px;">
+        <i class="fas fa-user-friends" style="margin-right:8px;"></i> Find Me On
+      </h3>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li style="margin:8px 0;">
+          <a href="https://www.linkedin.com/in/shristi-sharma-881917260" target="_blank" style="color:white; text-decoration:none;">
+            <i class="fab fa-linkedin" style="color:#0e76a8; margin-right:8px;"></i> LinkedIn
+          </a>
+        </li>
+        <li style="margin:8px 0;">
+          <a href="https://github.com/shristiss0905" target="_blank" style="color:white; text-decoration:none;">
+            <i class="fab fa-github" style="margin-right:8px;"></i> GitHub
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Right Side -->
+    <div style="flex:1; min-width:250px;">
+      <h3 style="color:#ccc; margin-bottom:15px;">Any query? Want to connect?</h3>
+      <form action="mailto:ss.shristi.sharma@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Name" required 
+               style="width:100%; margin:8px 0; padding:12px; border:none; border-radius:5px;">
+        <input type="email" name="email" placeholder="Email" required 
+               style="width:100%; margin:8px 0; padding:12px; border:none; border-radius:5px;">
+        <input type="text" name="subject" placeholder="Subject" 
+               style="width:100%; margin:8px 0; padding:12px; border:none; border-radius:5px;">
+        <textarea name="message" placeholder="Message" required 
+                  style="width:100%; margin:8px 0; padding:12px; border:none; border-radius:5px; height:120px;"></textarea>
+        <button type="submit" 
+                style="background:#00aced; color:white; padding:12px 20px; border:none; border-radius:5px; cursor:pointer; font-weight:bold;">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
@@ -209,3 +202,4 @@
 	</body>
 
 </html>
+
